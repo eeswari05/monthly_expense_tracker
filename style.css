@@ -1,0 +1,222 @@
+#header{
+    color: #f0f0f0;
+    text-align: center;
+    text-shadow: 1px 1px 0 #ffcccc,
+                2px 2px 0 #ff9999,
+                3px 3px 0 #ff6666,
+                4px 4px 0 #ff3333,
+                5px 5px 0 #ff0000,
+                6px 6px 0 #cc0000;
+
+    background-color: rgba(135, 124, 145,0.8);
+    position: fixed;
+    top:0;
+    margin-bottom: 10px;
+    width: 100vw;
+    padding-top: 8px;
+    padding-bottom: 8px;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+input{
+    border-radius: 5px;
+    border-color: rgb(211, 193, 228);
+    box-shadow: inset -2px -3px 10px rgba(233, 225, 232),
+                inset 2px 3px 10px rgba(233, 225, 232);
+
+}
+input:focus{
+			outline: 2px solid rgb(91, 10, 73);
+		}
+#monthly_income{
+    padding: 30px;
+    width: 350px;
+    margin-top: 80px;
+    border-radius: 10px;
+    border-collapse: collapse;
+    background-color: rgba(237, 221, 200,0.6);
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: -2px -3px 10px rgb(234, 237, 204),
+                2px 3px 10px rgb(234, 237, 204);
+    
+}
+#monthly_income:hover{
+    box-shadow: -2px -3px 15px rgb(178, 185, 111),
+                2px 3px 15px rgb(178, 185, 111);
+    transition: background-color 0.5s ease-in-out;
+}
+#expense_form{
+    margin-top: 70px;
+    padding: 10px  20px;
+    width: 400px;
+    border-radius: 10px;
+    border-collapse: collapse;
+    background-color: rgba(222, 207, 187,0.8);
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: -2px -3px 10px rgb(233, 237, 197),
+                2px 3px 10px rgb(233, 237, 197);
+    
+}
+#expense_form:hover{
+    box-shadow: -2px -3px 15px rgb(178, 185, 111),
+                2px 3px 15px rgb(178, 185, 111);
+    transition: background-color 0.5s ease-in-out 0.5s;
+}
+table{
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0px 0px 10px white;
+    border: 1px solid white;
+    margin-left: auto;
+    margin-right: auto;
+    color: rgb(89, 72, 237);
+    padding: 5px;
+    background-color:rgba(111, 236, 195,0.5) ;
+}
+thead{
+    border: 2px;
+    background-color: rgba(220, 253, 3, 0.916);
+    border-radius: 5px;
+}
+th{
+    padding: 8px;
+}
+tbody{
+    padding: 10px;
+    background-color: rgba(72, 209, 102, 0.8);
+    border-radius: 5px;
+    color: black;
+}
+#calculate{
+    margin: 50px;
+    text-align: right;
+    padding: 10px;
+    padding-right: 10px;
+    width: 230px;
+    background-color: rgba(224, 211, 193,0.8);
+    border-radius: 10px;
+    margin-left: 500px;
+    box-shadow:  -2px -3px 10px rgba(224, 211, 193,0.6),
+                 2px 3px 10px rgba(224, 211, 193,0.6);
+}
+
+body{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+              url("https://files.123freevectors.com/wp-content/original/119530-pink-abstract-background-design.jpg") no-repeat center center fixed;
+    /* background-image: url("https://files.123freevectors.com/wp-content/original/119530-pink-abstract-background-design.jpg");
+    background-attachment: fixed; */
+    background-size: cover;
+}
+#button1{
+    border-radius: 10px;
+	width:80px;
+	border:none;
+	padding:5px;
+	background-color:rgb(107, 80, 181);
+	cursor:pointer;
+	font-weight:bold;
+    margin: 5px;
+}
+#button1:hover{
+	box-shadow:0px 0px 5px rgb(1, 1, 8);
+	background-color: rgb(127, 112, 171);
+	color:white;
+    transition: background-color 0.5s ease-in-out;
+}
+#edit_btn{
+    border-radius: 10px;
+	width:80px;
+	border:none;
+	padding:5px;
+	background-color:rgb(111, 223, 245);
+	cursor:pointer;
+	font-weight:bold;
+    margin: 5px;
+}
+#edit_btn:hover{
+	box-shadow:0px 0px 5px rgb(2, 2, 16);
+	background-color: rgba(127, 198, 206);
+	color:white;
+    transition: background-color 0.5s ease-in-out;
+}
+#delete_btn{
+    border-radius: 10px;
+	width:70px;
+	border:none;
+	padding:5px;
+	background-color:rgb(224, 22, 18);
+	cursor:pointer;
+	font-weight:bold;
+    margin: 5px;
+}
+#delete_btn:hover{
+    box-shadow:0px 0px 5px rgb(2, 2, 16);
+	background-color: rgba(234, 43, 21);
+	color:white;
+    transition: background-color 0.5s ease-in-out;
+}
+
+#enter{
+    border-radius: 10px;
+	width:80px;
+	border:none;
+	padding:5px;
+	background-color:rgb(43, 197, 12);
+	cursor:pointer;
+	font-weight:bold;
+    margin: 5px;
+}
+#enter:hover{
+    box-shadow:0px 0px 5px rgb(2, 2, 16);
+	background-color: rgba(31, 215, 58, 0.5);
+	color:white;
+    transition: background-color 0.5s ease-in-out;
+}
+select{
+    border-radius: 5px;
+    border-color: rgb(211, 193, 228);
+    box-shadow: inset -2px -3px 10px rgba(233, 225, 232),
+                inset 2px 3px 10px rgb(223, 212, 222);
+}
+#remaining_balance{
+            background-color: rgb(204, 11, 11);
+            border-radius: 5px;
+            padding-right: 5px;
+            border: none;
+            animation: pulse 2s  infinite;
+            color: white;
+            
+}
+@keyframes pulse{
+            0%{
+                transform: scale(1);
+            }
+            50%{
+                transform: scale(1.1);
+            }
+            100%{
+                transform: scale(1);
+            }
+        }
+@media(max-width:600px){
+    #calculate{
+        margin-left:150px
+        
+    }
+    #expense_form{
+        width: 300px;
+    }
+    #table_section{
+        width: 200px;
+        margin-left:40px
+    }
+   
+}
